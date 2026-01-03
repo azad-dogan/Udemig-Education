@@ -1,0 +1,15 @@
+@mixin laptop {
+    @media (max-width: 1300px) {
+       @content;
+    }
+}
+
+@mixin tablet {
+    @media (max-width: 1000px) {
+          @content;
+    }
+}
+
+@mixin container {
+    padding: 70px 17% 60px;
+}

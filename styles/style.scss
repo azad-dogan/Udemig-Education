@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+// css Reset
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+//  scss import
+@import "./variables";
+@import "./mixin";
+@import "./header";
+@import "./home";
+@import "./educations";
+@import "./about-us";
+@import "./popular-educations";
+@import "./contact-us";
+@import "./footer";
+
+
+// global style
+body{
+    margin-top: 80px;
+    font-family: "poppins", sans-serif;
+    background-color: $bg-color;
+    color: $text-color;
+    
+}
+
+a{
+    color: $text-color;
+}
+
+.flexBox{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.transition{
+    transition: all 0.5s ease-in-out;
+}
+
+.btn{
+    padding: 13px 40px;
+    display: inline-block;
+    background-color: $main-color;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: 2px solid transparent;
+    @extend .transition;
+    cursor: pointer;
+    &:hover{
+        border: 2px solid white;
+        transform: translateX(10px);
+        background: transparent;
+        color: $text-color;
+    }
+}
